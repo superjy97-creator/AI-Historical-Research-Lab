@@ -1,0 +1,4 @@
+# 개발 전용 (검사·시험)
+-r requirements.txt
+pytest==9.2.0
+ruff==0.17.6

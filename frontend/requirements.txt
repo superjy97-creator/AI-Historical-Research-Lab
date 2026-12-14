@@ -1,0 +1,4 @@
+# Streamlit 화면 실행·배포 전용 패키지 (루트 requirements.txt 버전과 일치)
+# [이유] 화면은 백엔드 API만 호출하므로 DB·LLM 패키지를 빼서 Streamlit Cloud 배포 속도와 안정성을 높인다.
+streamlit==1.68.0
+httpx==0.28.1

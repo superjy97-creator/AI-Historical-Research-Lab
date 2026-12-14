@@ -1,0 +1,55 @@
+# 파이썬 가상환경
+.venv/
+
+# 파이썬 캐시 및 테스트 임시 파일
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 환경 변수 및 비밀정보
+.env
+.env.*
+!.env.example
+
+# 개인 프로젝트 전용 비공개 수업 자료
+/docs/02_course/
+
+# 옵시디언 개인 작업 화면 설정
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+
+# 임시 파일 및 실행 로그
+*.tmp
+*.log
+# 비밀값·인증서 파일(Streamlit 비밀 설정, 키·인증서)
+.streamlit/secrets.toml
+**/secrets*.toml
+*.pem
+*.key
+*.p12
+*.pfx
+
+# AI 도구 개인 로컬 설정
+.codex/
+.claude/settings.local.json
+.claude/**/settings.local.*
+.agents/**/settings.local.*
+.ruff_cache/
+
+# Obsidian 캐시
+**/.obsidian/cache
+
+# Git 번들(체크포인트 보관용, GitHub 업로드 금지)
+*.bundle
+
+# 저작권 미확인 영상 요약 부록(로컬 보관, 업로드 제외)
+/docs/01_references/appendix/
+
+# AI 일회성 작업 파일, 발표 빌드 의존성, Office 잠금 파일
+tools/ai_workspace/
+node_modules/
+~$*
+
+# 공공데이터 원본 ZIP 복사본과 크기 때문에 내 PC 에만 두는 가공본(승정원일기)
+/data/raw/
+/data/local/

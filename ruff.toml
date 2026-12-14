@@ -1,0 +1,11 @@
+# Ruff 설정 — 2026-12-12 사용자 결정: 보안 규칙(S, flake8-bandit 계열) 상시 활성화
+# Bandit 별도 설치 대신 Ruff S 규칙을 쓴다. 작업 단위마다 `ruff check .`로 검증한다.
+target-version = "py311"
+
+[lint]
+# 기본 규칙(E4·E7·E9·F)에 보안 규칙 S를 더한다.
+extend-select = ["S"]
+
+[lint.per-file-ignores]
+# pytest는 assert로 검증하므로 시험 코드에서만 S101(assert 사용)을 허용한다.
+"tests/**" = ["S101"]

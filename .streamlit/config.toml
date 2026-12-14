@@ -1,0 +1,29 @@
+# AI 역사학 연구실 — Streamlit 화면 테마 설정 (plan_v2.md 클래식 네이비 기준)
+# [이유] 프로젝트 루트에 두면 로컬(프로젝트 루트 기준 실행)과 Streamlit Community Cloud(저장소 루트 기준)
+#        모두에서 이 설정을 자동으로 읽어 색상을 통일한다. 그림자·배경 이미지 없이 색 대비로 영역을 구분한다.
+
+[theme]
+# 밝은 테마를 바탕으로 본문 색을 지정한다.
+base = "light"
+# 주요 버튼·선택 표시 색(청록)
+primaryColor = "#185F55"
+# 본문 전체 배경 색(밝은 베이지)
+backgroundColor = "#F2EBDD"
+# 본문 안 카드·입력창 등 보조 영역 배경(베이지 톤의 약한 대비)
+secondaryBackgroundColor = "#E6DEC9"
+# 본문 글자 색(짙은 남회색)
+textColor = "#202B38"
+# 본문 링크·보조 강조 색(밝은 배경용 짙은 골드)
+linkColor = "#805619"
+
+[theme.sidebar]
+# 왼쪽 사이드바 전체 배경 색(클래식 네이비)
+backgroundColor = "#24364B"
+# 사이드바 내부 위젯 배경 색(더 짙은 네이비로 영역 구분)
+secondaryBackgroundColor = "#1B2A3B"
+# 네이비 배경 위 글자 색(밝은 베이지로 대비 확보)
+textColor = "#F2EBDD"
+# 사이드바 안의 주요 버튼·강조 색(어두운 배경용 밝은 골드)
+primaryColor = "#D8BA7C"
+# 사이드바 링크 색(밝은 골드)
+linkColor = "#D8BA7C"

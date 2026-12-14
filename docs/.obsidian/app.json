@@ -1,0 +1,9 @@
+{
+  "newLinkFormat": "relative",
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": true,
+  "showUnsupportedFiles": true,
+  "strictLineBreaks": true,
+  "showLineNumber": true,
+  "useTab": false
+}

@@ -1,0 +1,16 @@
+# 서비스 실행용 (Python 3.11.2) — 2026-12-08 모의 설치로 호환 확인
+crewai[anthropic,google-genai]==1.15.50
+openai==2.54.0
+anthropic==0.73.0
+google-genai==1.65.0
+fastapi==0.165.2
+uvicorn==0.56.0
+streamlit==1.68.0
+SQLAlchemy==2.1.10
+PyMySQL==1.2.4
+python-dotenv==1.2.4
+httpx==0.28.1
+pydantic==2.12.5
+certifi
+# 공개 원문 PDF 의 쪽 번호 추출(crewai 가 이미 설치하는 패키지의 버전 고정)
+pdfplumber==0.11.11

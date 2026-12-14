@@ -1,0 +1,923 @@
+{
+ "rules": "XML paragraph 본문 추출, 줄바꿈·한자 사이 공백 제거, 쓸 수 없는 문자참조는 □ 로 바꾸고 기사 ID 기록",
+ "datasets": {
+  "sillok": {
+   "title": "조선왕조실록 정보_실록원문",
+   "provider": "교육부 국사편찬위원회",
+   "license": "공공누리 제1유형(출처표시), 인공지능 학습용",
+   "url": "https://www.data.go.kr/data/15053647/fileData.do",
+   "license_checked": "2026-12-15",
+   "raw_file": "교육부 국사편찬위원회_조선왕조실록 정보_실록원문_20260821.zip",
+   "raw_sha256": "56d2e3c54e5e8df349af12239d5b38355fefa0bb3b9984e14a4171d6735de85d"
+  },
+  "sagi": {
+   "title": "한국사데이터베이스 정보_삼국사기 원문",
+   "provider": "교육부 국사편찬위원회",
+   "license": "공공누리 제1유형(출처표시), 인공지능 학습용",
+   "url": "https://www.data.go.kr/data/15053635/fileData.do",
+   "license_checked": "2026-12-15",
+   "raw_file": "교육부 국사편찬위원회_한국사데이터베이스 정보_삼국사기 원문_20261030.zip",
+   "raw_sha256": "fa0b80e7f4f555e000eba584656a7862ee15ca35c977e47ad5bd1a126adefa20"
+  },
+  "sjw": {
+   "title": "승정원일기 정보",
+   "provider": "교육부 국사편찬위원회",
+   "license": "공공누리 제1유형(출처표시), 인공지능 학습용",
+   "url": "https://www.data.go.kr/data/15064218/fileData.do",
+   "license_checked": "2026-12-15",
+   "raw_file": "교육부 국사편찬위원회_승정원일기 정보_20260818.zip",
+   "raw_sha256": "f0427d0a7a7d75c3f4b732a88dbba8f68ca55e864535bc52f26bab560b636cda"
+  }
+ },
+ "files": [
+  {
+   "path": "corpus/sillok/waa.jsonl.gz",
+   "collection": "sillok",
+   "group": "waa",
+   "reign": "태조",
+   "edition": "",
+   "articles": 2477,
+   "repaired_ids": [],
+   "sha256": "cf1e3819d8cbdda5650aedcd23f74aef9994a4ad208bb35fe7b530344d8962a8"
+  },
+  {
+   "path": "corpus/sillok/wba.jsonl.gz",
+   "collection": "sillok",
+   "group": "wba",
+   "reign": "정종",
+   "edition": "",
+   "articles": 652,
+   "repaired_ids": [],
+   "sha256": "5488d4685b1f6c36901db54416a49228cc1c46f057cac2bd03048a8c7df81243"
+  },
+  {
+   "path": "corpus/sillok/wca.jsonl.gz",
+   "collection": "sillok",
+   "group": "wca",
+   "reign": "태종",
+   "edition": "",
+   "articles": 10576,
+   "repaired_ids": [],
+   "sha256": "678f8bb43f49213ecd8c431425fc762e43722b49a500fc1dd2fea957b7c02fa3"
+  },
+  {
+   "path": "corpus/sillok/wda.jsonl.gz",
+   "collection": "sillok",
+   "group": "wda",
+   "reign": "세종",
+   "edition": "",
+   "articles": 32844,
+   "repaired_ids": [],
+   "sha256": "90f279d67d3390c3df207b2b8961e3f2885c649221d3b9ae12bad442e119427a"
+  },
+  {
+   "path": "corpus/sillok/wea.jsonl.gz",
+   "collection": "sillok",
+   "group": "wea",
+   "reign": "문종",
+   "edition": "",
+   "articles": 2702,
+   "repaired_ids": [],
+   "sha256": "63987f60246fa882ae7241104eb3479b114f11c568c88292ca3ef79a44ed7e5d"
+  },
+  {
+   "path": "corpus/sillok/wfa.jsonl.gz",
+   "collection": "sillok",
+   "group": "wfa",
+   "reign": "단종",
+   "edition": "",
+   "articles": 2592,
+   "repaired_ids": [],
+   "sha256": "c2130292c623d3de4b2ebba323bc13cbc22d5cec8048fe9f041027d882840440"
+  },
+  {
+   "path": "corpus/sillok/wga.jsonl.gz",
+   "collection": "sillok",
+   "group": "wga",
+   "reign": "세조",
+   "edition": "",
+   "articles": 11090,
+   "repaired_ids": [],
+   "sha256": "fc0e46935660e87a0c1cd88db6619e0657a4013297d11c2b643275136eb22469"
+  },
+  {
+   "path": "corpus/sillok/wha.jsonl.gz",
+   "collection": "sillok",
+   "group": "wha",
+   "reign": "예종",
+   "edition": "",
+   "articles": 1524,
+   "repaired_ids": [],
+   "sha256": "eff169c30242c872e33845b01961609dfcef58d1d94fb946122066b6cf7872bf"
+  },
+  {
+   "path": "corpus/sillok/wia.jsonl.gz",
+   "collection": "sillok",
+   "group": "wia",
+   "reign": "성종",
+   "edition": "",
+   "articles": 32782,
+   "repaired_ids": [],
+   "sha256": "e2cb3739c23e548313f220bd98930c7546804a8cea7f4e7bcf410c479ac2e709"
+  },
+  {
+   "path": "corpus/sillok/wja.jsonl.gz",
+   "collection": "sillok",
+   "group": "wja",
+   "reign": "연산군",
+   "edition": "",
+   "articles": 12169,
+   "repaired_ids": [],
+   "sha256": "dd1e2c6c2b694b603dbef96cd37766d481a43dd6306b895a2759d88662fecf25"
+  },
+  {
+   "path": "corpus/sillok/wka.jsonl.gz",
+   "collection": "sillok",
+   "group": "wka",
+   "reign": "중종",
+   "edition": "",
+   "articles": 40173,
+   "repaired_ids": [],
+   "sha256": "46026741994c51518803ea2869c89d61d8c3e8fa16de5c58742b199027542130"
+  },
+  {
+   "path": "corpus/sillok/wla.jsonl.gz",
+   "collection": "sillok",
+   "group": "wla",
+   "reign": "인종",
+   "edition": "",
+   "articles": 682,
+   "repaired_ids": [],
+   "sha256": "a8c2a5f52fed080efd1e45f713cced674af3942e28a2f74274a1b2c4dffbe828"
+  },
+  {
+   "path": "corpus/sillok/wma.jsonl.gz",
+   "collection": "sillok",
+   "group": "wma",
+   "reign": "명종",
+   "edition": "",
+   "articles": 15341,
+   "repaired_ids": [],
+   "sha256": "b69cf83fce28fdf79fff831688af584ca7cc509c88c1fbb594473d54aeebc2db"
+  },
+  {
+   "path": "corpus/sillok/wna.jsonl.gz",
+   "collection": "sillok",
+   "group": "wna",
+   "reign": "선조",
+   "edition": "선조실록",
+   "articles": 27207,
+   "repaired_ids": [],
+   "sha256": "ca3680c816077bdab671b2a2faac0c4f2ae211d17db05ed279e7b47fc9d3129e"
+  },
+  {
+   "path": "corpus/sillok/wnb.jsonl.gz",
+   "collection": "sillok",
+   "group": "wnb",
+   "reign": "선조",
+   "edition": "선조수정실록",
+   "articles": 2350,
+   "repaired_ids": [],
+   "sha256": "6b77f5584e83e65875178cc3975a05b27ea1e36883f0c2493f420f6cd8244a6a"
+  },
+  {
+   "path": "corpus/sillok/woa.jsonl.gz",
+   "collection": "sillok",
+   "group": "woa",
+   "reign": "광해군",
+   "edition": "광해군일기 중초본(태백산본)",
+   "articles": 22324,
+   "repaired_ids": [],
+   "sha256": "49832363ee85041e6e39068458a36dc75a7c0771ffe627a5de160d88424c8c00"
+  },
+  {
+   "path": "corpus/sillok/wob.jsonl.gz",
+   "collection": "sillok",
+   "group": "wob",
+   "reign": "광해군",
+   "edition": "광해군일기 정초본(정족산본)",
+   "articles": 19008,
+   "repaired_ids": [],
+   "sha256": "5612e3ffad78222c69918a14f6d4ba111edfdad00ec55794935dad59806b9f55"
+  },
+  {
+   "path": "corpus/sillok/wpa.jsonl.gz",
+   "collection": "sillok",
+   "group": "wpa",
+   "reign": "인조",
+   "edition": "",
+   "articles": 16400,
+   "repaired_ids": [],
+   "sha256": "a39b27dc473d2128f48e05d03ee51bf6799fc2659073d3928179ea5973cb0ada"
+  },
+  {
+   "path": "corpus/sillok/wqa.jsonl.gz",
+   "collection": "sillok",
+   "group": "wqa",
+   "reign": "효종",
+   "edition": "",
+   "articles": 5570,
+   "repaired_ids": [
+    "wqa_10602030_001",
+    "wqa_10604014_001",
+    "wqa_10605011_001",
+    "wqa_10606009_001",
+    "wqa_10607027_001"
+   ],
+   "sha256": "59705b8ee733932d6759b5adf28d3b84b9024445bc05f2255e988988e89d5a54"
+  },
+  {
+   "path": "corpus/sillok/wra.jsonl.gz",
+   "collection": "sillok",
+   "group": "wra",
+   "reign": "현종",
+   "edition": "현종실록",
+   "articles": 9502,
+   "repaired_ids": [
+    "wra_10401015_001",
+    "wra_10402007_001",
+    "wra_10402022_001",
+    "wra_10403004_002",
+    "wra_10403013_003",
+    "wra_10403017_001",
+    "wra_10404001_001",
+    "wra_10406021_002",
+    "wra_10507011_002",
+    "wra_10509003_001",
+    "wra_10509009_003",
+    "wra_10509009_005",
+    "wra_10509012_001",
+    "wra_10509017_001",
+    "wra_10509024_002",
+    "wra_10510001_003",
+    "wra_10510013_001",
+    "wra_10510023_001"
+   ],
+   "sha256": "8f5334afa65a8773b47b454c7d5440a554a2d9cfce9443161f4e18dda79a9d9d"
+  },
+  {
+   "path": "corpus/sillok/wrb.jsonl.gz",
+   "collection": "sillok",
+   "group": "wrb",
+   "reign": "현종",
+   "edition": "현종개수실록",
+   "articles": 10712,
+   "repaired_ids": [
+    "wrb_10401015_001",
+    "wrb_10402007_001",
+    "wrb_10402022_001",
+    "wrb_10402022_003",
+    "wrb_10402024_002",
+    "wrb_10403004_002",
+    "wrb_10403012_001",
+    "wrb_10403012_002",
+    "wrb_10403017_001",
+    "wrb_10404001_001",
+    "wrb_10404009_001",
+    "wrb_10406021_001",
+    "wrb_10507011_002",
+    "wrb_10507027_003",
+    "wrb_10508010_001",
+    "wrb_10509003_001",
+    "wrb_10509009_003",
+    "wrb_10509010_004",
+    "wrb_10509017_002",
+    "wrb_10509024_002",
+    "wrb_10510013_003",
+    "wrb_10510023_001"
+   ],
+   "sha256": "073cc2b3747d4f011d29ae7cfe310f3aea246fec8bbcb37ec0d43ad22452eac2"
+  },
+  {
+   "path": "corpus/sillok/wsa.jsonl.gz",
+   "collection": "sillok",
+   "group": "wsa",
+   "reign": "숙종",
+   "edition": "숙종실록",
+   "articles": 24825,
+   "repaired_ids": [],
+   "sha256": "46c454a4e4b1f1b9e9247681af697d067ac67fc55555756f1c1a2bbe84b12f9e"
+  },
+  {
+   "path": "corpus/sillok/wsb.jsonl.gz",
+   "collection": "sillok",
+   "group": "wsb",
+   "reign": "숙종",
+   "edition": "숙종실록 보궐정오",
+   "articles": 1107,
+   "repaired_ids": [],
+   "sha256": "41e32d3c394a66b8e6c3cd896680b489618b6a740fae06d5b766b7d54b98dd56"
+  },
+  {
+   "path": "corpus/sillok/wta.jsonl.gz",
+   "collection": "sillok",
+   "group": "wta",
+   "reign": "경종",
+   "edition": "경종실록",
+   "articles": 2804,
+   "repaired_ids": [],
+   "sha256": "b086a88647d6b78e5e0847f34af1c90d483ffb6272fb73a00b63da0f2e910905"
+  },
+  {
+   "path": "corpus/sillok/wtb.jsonl.gz",
+   "collection": "sillok",
+   "group": "wtb",
+   "reign": "경종",
+   "edition": "경종수정실록",
+   "articles": 489,
+   "repaired_ids": [],
+   "sha256": "8a4faf701887d2d866f73a81fd7b08d6fc9457cb097ea063efc364287850fa47"
+  },
+  {
+   "path": "corpus/sillok/wua.jsonl.gz",
+   "collection": "sillok",
+   "group": "wua",
+   "reign": "영조",
+   "edition": "",
+   "articles": 37425,
+   "repaired_ids": [],
+   "sha256": "f3a4441a18361df37b87e343e1f9bf57fa11d44bcae0b6170f26a3c14ce453ce"
+  },
+  {
+   "path": "corpus/sillok/wva.jsonl.gz",
+   "collection": "sillok",
+   "group": "wva",
+   "reign": "정조",
+   "edition": "",
+   "articles": 18011,
+   "repaired_ids": [],
+   "sha256": "33eb461c58d1847c5dc430f1552b2e5e6bab1f290dbe905951f3a7a670f96726"
+  },
+  {
+   "path": "corpus/sillok/wwa.jsonl.gz",
+   "collection": "sillok",
+   "group": "wwa",
+   "reign": "순조",
+   "edition": "",
+   "articles": 15991,
+   "repaired_ids": [],
+   "sha256": "a865b828d505dc22a35783f52598e8428d85557db82a47567e253083741d0dc5"
+  },
+  {
+   "path": "corpus/sillok/wxa.jsonl.gz",
+   "collection": "sillok",
+   "group": "wxa",
+   "reign": "헌종",
+   "edition": "",
+   "articles": 4186,
+   "repaired_ids": [],
+   "sha256": "f7b663906d76ff7c113955c899b649839c208604df8103139c955e2f74757984"
+  },
+  {
+   "path": "corpus/sillok/wya.jsonl.gz",
+   "collection": "sillok",
+   "group": "wya",
+   "reign": "철종",
+   "edition": "",
+   "articles": 5968,
+   "repaired_ids": [],
+   "sha256": "a44bbf4d381aacc912fdbc78d98eece329c0511e8ab35310bf947ead7fb7c4f3"
+  },
+  {
+   "path": "corpus/sagi/sg.jsonl.gz",
+   "collection": "sagi",
+   "group": "sg",
+   "reign": "삼국",
+   "edition": "",
+   "articles": 4613,
+   "repaired_ids": [],
+   "sha256": "221afecea2c2296da363df8e7321e9305c3dedc0ff486a240289fe165934377f"
+  },
+  {
+   "path": "corpus/sjw/A01.jsonl.gz",
+   "collection": "sjw",
+   "group": "A01",
+   "reign": "인조",
+   "edition": "",
+   "articles": 2388,
+   "repaired_ids": [],
+   "sha256": "4cdf12fe9b5e4906a1d0024349239b258ec2a3d4eee47f9f14e1e7fc8764e42d"
+  },
+  {
+   "path": "corpus/sjw/A03.jsonl.gz",
+   "collection": "sjw",
+   "group": "A03",
+   "reign": "인조",
+   "edition": "",
+   "articles": 4593,
+   "repaired_ids": [],
+   "sha256": "ff9dce027177b3ba5001ef260aa59e5b4a69b371b6e296f29fae504a229c64dc"
+  },
+  {
+   "path": "corpus/sjw/A04.jsonl.gz",
+   "collection": "sjw",
+   "group": "A04",
+   "reign": "인조",
+   "edition": "",
+   "articles": 4028,
+   "repaired_ids": [],
+   "sha256": "6069a6bd5b75bae488bf5d875b270a7ed7bb448ace24e81348664edbb748818c"
+  },
+  {
+   "path": "corpus/sjw/A05.jsonl.gz",
+   "collection": "sjw",
+   "group": "A05",
+   "reign": "인조",
+   "edition": "",
+   "articles": 3307,
+   "repaired_ids": [],
+   "sha256": "0968b3e9c8b67b079de1546e9c35168d3f76a614dc0754dbe315eeef1bf6d3f1"
+  },
+  {
+   "path": "corpus/sjw/A06.jsonl.gz",
+   "collection": "sjw",
+   "group": "A06",
+   "reign": "인조",
+   "edition": "",
+   "articles": 3494,
+   "repaired_ids": [],
+   "sha256": "3a16cc09a3fc65cda269d4de2772d27224515e6dcb084e0d161cb6b42233b73e"
+  },
+  {
+   "path": "corpus/sjw/A07.jsonl.gz",
+   "collection": "sjw",
+   "group": "A07",
+   "reign": "인조",
+   "edition": "",
+   "articles": 4300,
+   "repaired_ids": [],
+   "sha256": "f270982d5ffe8522405bfc23c4dcc59ff8b5118aed4098e7da131a9f28ec202d"
+  },
+  {
+   "path": "corpus/sjw/A08.jsonl.gz",
+   "collection": "sjw",
+   "group": "A08",
+   "reign": "인조",
+   "edition": "",
+   "articles": 3376,
+   "repaired_ids": [],
+   "sha256": "f56d7623e8789a36aa09b736c6e9db628367adf69c8c0a9a7b4a50bb8971b1cd"
+  },
+  {
+   "path": "corpus/sjw/A09.jsonl.gz",
+   "collection": "sjw",
+   "group": "A09",
+   "reign": "인조",
+   "edition": "",
+   "articles": 3934,
+   "repaired_ids": [],
+   "sha256": "0f435efeba33ba79ba614e6552a0a9bebecdb50406b94110fa541b73d621203b"
+  },
+  {
+   "path": "corpus/sjw/A10.jsonl.gz",
+   "collection": "sjw",
+   "group": "A10",
+   "reign": "인조",
+   "edition": "",
+   "articles": 3506,
+   "repaired_ids": [],
+   "sha256": "389a44921f2a245a208ea30890a361cf34dee3be8f07c516956aea3c910c7a05"
+  },
+  {
+   "path": "corpus/sjw/A11.jsonl.gz",
+   "collection": "sjw",
+   "group": "A11",
+   "reign": "인조",
+   "edition": "",
+   "articles": 2466,
+   "repaired_ids": [],
+   "sha256": "8ce61aa4385e91497bd9c524b3f0e4c7cb98c17042f45848e2ae9cb8998f1fa1"
+  },
+  {
+   "path": "corpus/sjw/A12.jsonl.gz",
+   "collection": "sjw",
+   "group": "A12",
+   "reign": "인조",
+   "edition": "",
+   "articles": 3024,
+   "repaired_ids": [],
+   "sha256": "f5d0a4ad045fb43e816155d901e5a32333ded9b95789c8a323a11d59af1ed714"
+  },
+  {
+   "path": "corpus/sjw/A13.jsonl.gz",
+   "collection": "sjw",
+   "group": "A13",
+   "reign": "인조",
+   "edition": "",
+   "articles": 3377,
+   "repaired_ids": [],
+   "sha256": "68b4ab10699f2fb0fc24be978119f6e83f193d1b13f9e3f7a047f34b092c93b1"
+  },
+  {
+   "path": "corpus/sjw/A14.jsonl.gz",
+   "collection": "sjw",
+   "group": "A14",
+   "reign": "인조",
+   "edition": "",
+   "articles": 3102,
+   "repaired_ids": [],
+   "sha256": "98bcee06eb8ff0ac17d7b66c3f2256e77c62ce9231b2b09aacb10d7a9807b97e"
+  },
+  {
+   "path": "corpus/sjw/A15.jsonl.gz",
+   "collection": "sjw",
+   "group": "A15",
+   "reign": "인조",
+   "edition": "",
+   "articles": 5348,
+   "repaired_ids": [],
+   "sha256": "f74198bb08e68161423b4eab5f26bf4036bd37a90b9b294160e04e3f845433c8"
+  },
+  {
+   "path": "corpus/sjw/A16.jsonl.gz",
+   "collection": "sjw",
+   "group": "A16",
+   "reign": "인조",
+   "edition": "",
+   "articles": 4174,
+   "repaired_ids": [],
+   "sha256": "fe03e667c9af4b6a407f0939a8306715269a3aec802da1df3fd089c1cbdc0faf"
+  },
+  {
+   "path": "corpus/sjw/A17.jsonl.gz",
+   "collection": "sjw",
+   "group": "A17",
+   "reign": "인조",
+   "edition": "",
+   "articles": 5185,
+   "repaired_ids": [],
+   "sha256": "dc039fdbcb2623f49b18f80e52ec2b805f9c8cd2c70ee823bbfb1e289bf94ac7"
+  },
+  {
+   "path": "corpus/sjw/A18.jsonl.gz",
+   "collection": "sjw",
+   "group": "A18",
+   "reign": "인조",
+   "edition": "",
+   "articles": 4072,
+   "repaired_ids": [],
+   "sha256": "17f3ea84b58d55c8314ea595d7b030ea3443958cffe116ee48125d554802d0bc"
+  },
+  {
+   "path": "corpus/sjw/A19.jsonl.gz",
+   "collection": "sjw",
+   "group": "A19",
+   "reign": "인조",
+   "edition": "",
+   "articles": 3493,
+   "repaired_ids": [],
+   "sha256": "e17b3bb06b635a3cc9dfae33e2983f658b88756e3e75f18135f104a8c92c0a9c"
+  },
+  {
+   "path": "corpus/sjw/A20.jsonl.gz",
+   "collection": "sjw",
+   "group": "A20",
+   "reign": "인조",
+   "edition": "",
+   "articles": 2987,
+   "repaired_ids": [],
+   "sha256": "3fe08e1df386b2aefb97c53804d72e03e5892f08c6b62f97a46acd015a1236d2"
+  },
+  {
+   "path": "corpus/sjw/A21.jsonl.gz",
+   "collection": "sjw",
+   "group": "A21",
+   "reign": "인조",
+   "edition": "",
+   "articles": 3915,
+   "repaired_ids": [],
+   "sha256": "8efd19cedda2a176b0175fca4a68398155dad4418e8e43fe2a42f98dd1f3f75f"
+  },
+  {
+   "path": "corpus/sjw/A22.jsonl.gz",
+   "collection": "sjw",
+   "group": "A22",
+   "reign": "인조",
+   "edition": "",
+   "articles": 3230,
+   "repaired_ids": [],
+   "sha256": "9200f9102702d727b0c9d87ddd98e4215e3fda3f1ec2608435fd20bb1d698c90"
+  },
+  {
+   "path": "corpus/sjw/A23.jsonl.gz",
+   "collection": "sjw",
+   "group": "A23",
+   "reign": "인조",
+   "edition": "",
+   "articles": 2971,
+   "repaired_ids": [],
+   "sha256": "e36c924c4adf47ff1fe652f0bcfa0295fdf5d805cfafbf3f68c8cea8ce7fcac3"
+  },
+  {
+   "path": "corpus/sjw/A24.jsonl.gz",
+   "collection": "sjw",
+   "group": "A24",
+   "reign": "인조",
+   "edition": "",
+   "articles": 3114,
+   "repaired_ids": [],
+   "sha256": "9f71f462baac6a61e54e7da410efc2af5aabebb13eb9d61a6ff290749a03a62b"
+  },
+  {
+   "path": "corpus/sjw/A25.jsonl.gz",
+   "collection": "sjw",
+   "group": "A25",
+   "reign": "인조",
+   "edition": "",
+   "articles": 3053,
+   "repaired_ids": [],
+   "sha256": "f37b173e63f585ae913b057be44c26659eaa0c8c1a692245a410427fc8e7e998"
+  },
+  {
+   "path": "corpus/sjw/A26.jsonl.gz",
+   "collection": "sjw",
+   "group": "A26",
+   "reign": "인조",
+   "edition": "",
+   "articles": 3843,
+   "repaired_ids": [],
+   "sha256": "b23d2adc58e070f128c88b9cff0932451a203bd8e72e98c6cc43b9f5de6e747c"
+  },
+  {
+   "path": "corpus/sjw/A27.jsonl.gz",
+   "collection": "sjw",
+   "group": "A27",
+   "reign": "인조",
+   "edition": "",
+   "articles": 1725,
+   "repaired_ids": [],
+   "sha256": "a77c75dce723eb34ef0b6a0f7079db699b3e93c1097dd1e46026a86cb1184015"
+  },
+  {
+   "path": "corpus/sjw/B00.jsonl.gz",
+   "collection": "sjw",
+   "group": "B00",
+   "reign": "효종",
+   "edition": "",
+   "articles": 4375,
+   "repaired_ids": [],
+   "sha256": "65b501b8301c155f153ece23ddfd5a23e540d99440663b99d1fcc9db41ebfe92"
+  },
+  {
+   "path": "corpus/sjw/B01.jsonl.gz",
+   "collection": "sjw",
+   "group": "B01",
+   "reign": "효종",
+   "edition": "",
+   "articles": 5938,
+   "repaired_ids": [],
+   "sha256": "2fd74e67b9d8d02236ecf82f429c77bc2913337a9dad8e2032c718c37a4c61f8"
+  },
+  {
+   "path": "corpus/sjw/B02.jsonl.gz",
+   "collection": "sjw",
+   "group": "B02",
+   "reign": "효종",
+   "edition": "",
+   "articles": 6080,
+   "repaired_ids": [],
+   "sha256": "62dd148b298f7c2ae9a891b6229206fbdd5e6398ab55baf0e820331db92785fb"
+  },
+  {
+   "path": "corpus/sjw/B03.jsonl.gz",
+   "collection": "sjw",
+   "group": "B03",
+   "reign": "효종",
+   "edition": "",
+   "articles": 3877,
+   "repaired_ids": [],
+   "sha256": "7d15a80f8d1ec10b916e6e7161973d2e977aa2fe78c1304b60ea771d2878dcab"
+  },
+  {
+   "path": "corpus/sjw/B04.jsonl.gz",
+   "collection": "sjw",
+   "group": "B04",
+   "reign": "효종",
+   "edition": "",
+   "articles": 4260,
+   "repaired_ids": [],
+   "sha256": "e050b5c9a3516b088fea950003a330397c4e71d81bc382a986ad3f355dfe9a83"
+  },
+  {
+   "path": "corpus/sjw/B05.jsonl.gz",
+   "collection": "sjw",
+   "group": "B05",
+   "reign": "효종",
+   "edition": "",
+   "articles": 4757,
+   "repaired_ids": [],
+   "sha256": "30518a7e35f5bc0dde7e17e005393ff4be4c928b3919f28ddd2bd5e9ee42fdfd"
+  },
+  {
+   "path": "corpus/sjw/B06.jsonl.gz",
+   "collection": "sjw",
+   "group": "B06",
+   "reign": "효종",
+   "edition": "",
+   "articles": 3878,
+   "repaired_ids": [],
+   "sha256": "ae904a64aa6ead99cc4594357379e16d95f04bc5339e37c362e2a7354ee7f82e"
+  },
+  {
+   "path": "corpus/sjw/B07.jsonl.gz",
+   "collection": "sjw",
+   "group": "B07",
+   "reign": "효종",
+   "edition": "",
+   "articles": 5173,
+   "repaired_ids": [],
+   "sha256": "a73f5a2ac9d87393d772e085a36276d0fd243d95c2f04f88c746dd3ba784236a"
+  },
+  {
+   "path": "corpus/sjw/B08.jsonl.gz",
+   "collection": "sjw",
+   "group": "B08",
+   "reign": "효종",
+   "edition": "",
+   "articles": 4113,
+   "repaired_ids": [],
+   "sha256": "57ccd33686ea4c1bc1e664d1e5f7d7ce1a87e90936a10b8e1b59a245006512ba"
+  },
+  {
+   "path": "corpus/sjw/B09.jsonl.gz",
+   "collection": "sjw",
+   "group": "B09",
+   "reign": "효종",
+   "edition": "",
+   "articles": 5275,
+   "repaired_ids": [],
+   "sha256": "91b68dabac3e128b7a2be615c9e19a0fb8b3f134b372af0fef147745a9c3092b"
+  },
+  {
+   "path": "corpus/sjw/B10.jsonl.gz",
+   "collection": "sjw",
+   "group": "B10",
+   "reign": "효종",
+   "edition": "",
+   "articles": 2374,
+   "repaired_ids": [],
+   "sha256": "4003244a6cd4a8189bbf67f6213beeac425f3ce9c6351427d168d3ca58dcf4ab"
+  },
+  {
+   "path": "corpus/sjw/C00.jsonl.gz",
+   "collection": "sjw",
+   "group": "C00",
+   "reign": "현종",
+   "edition": "",
+   "articles": 2950,
+   "repaired_ids": [],
+   "sha256": "80d826122051f2d30e261d970a62673eac4f8c37a0e9a120032e9d8967be0011"
+  },
+  {
+   "path": "corpus/sjw/C01.jsonl.gz",
+   "collection": "sjw",
+   "group": "C01",
+   "reign": "현종",
+   "edition": "",
+   "articles": 5361,
+   "repaired_ids": [],
+   "sha256": "e2a4288d491fb4a9bdd091f14cbd9c2375257703cacb6d6f0571cb63a475766b"
+  },
+  {
+   "path": "corpus/sjw/C02.jsonl.gz",
+   "collection": "sjw",
+   "group": "C02",
+   "reign": "현종",
+   "edition": "",
+   "articles": 5560,
+   "repaired_ids": [],
+   "sha256": "a2b3993df1b93fa08e45cf3cbf11642c4ce63f60a2df70c4308b44836ac4d40a"
+  },
+  {
+   "path": "corpus/sjw/C03.jsonl.gz",
+   "collection": "sjw",
+   "group": "C03",
+   "reign": "현종",
+   "edition": "",
+   "articles": 4924,
+   "repaired_ids": [],
+   "sha256": "97cbf5d1693aff469eec6e55f7b4e59353170e9b051f1f30034b0b2e0fe0cc97"
+  },
+  {
+   "path": "corpus/sjw/C04.jsonl.gz",
+   "collection": "sjw",
+   "group": "C04",
+   "reign": "현종",
+   "edition": "",
+   "articles": 3937,
+   "repaired_ids": [],
+   "sha256": "1e48c79e6b7664221205404dc5509aed7829151d86fa1e773945f3dace0a65a1"
+  },
+  {
+   "path": "corpus/sjw/C05.jsonl.gz",
+   "collection": "sjw",
+   "group": "C05",
+   "reign": "현종",
+   "edition": "",
+   "articles": 4999,
+   "repaired_ids": [],
+   "sha256": "99ebabf69e223fddfcb431b377c75e1e4716f48e2c02fbfea81a48dfb7fe63dd"
+  },
+  {
+   "path": "corpus/sjw/C06.jsonl.gz",
+   "collection": "sjw",
+   "group": "C06",
+   "reign": "현종",
+   "edition": "",
+   "articles": 4775,
+   "repaired_ids": [],
+   "sha256": "9d983a13cf0c486f1401f6293942a51588714651d6eac010db001fb678727385"
+  },
+  {
+   "path": "corpus/sjw/C07.jsonl.gz",
+   "collection": "sjw",
+   "group": "C07",
+   "reign": "현종",
+   "edition": "",
+   "articles": 5544,
+   "repaired_ids": [],
+   "sha256": "5fe49fc9fd756c01708d1f689748c5f8213094d1a5b3d83a691d92928e0ed4c5"
+  },
+  {
+   "path": "corpus/sjw/C08.jsonl.gz",
+   "collection": "sjw",
+   "group": "C08",
+   "reign": "현종",
+   "edition": "",
+   "articles": 5080,
+   "repaired_ids": [],
+   "sha256": "81a38c30ce96ec64d8d7c7506fd061d19a9d2a261dbfbac5c2fc9cc9affc72e4"
+  },
+  {
+   "path": "corpus/sjw/C09.jsonl.gz",
+   "collection": "sjw",
+   "group": "C09",
+   "reign": "현종",
+   "edition": "",
+   "articles": 5909,
+   "repaired_ids": [],
+   "sha256": "af1837faae10d6c4ce9747f207d631bb65cad64f897632e8feabc9968afba7b1"
+  },
+  {
+   "path": "corpus/sjw/C10.jsonl.gz",
+   "collection": "sjw",
+   "group": "C10",
+   "reign": "현종",
+   "edition": "",
+   "articles": 4622,
+   "repaired_ids": [],
+   "sha256": "772c0989c630dcbeaf599bf7e16c5a269ab0bf64256720f972bc12fb683d1ac2"
+  },
+  {
+   "path": "corpus/sjw/C11.jsonl.gz",
+   "collection": "sjw",
+   "group": "C11",
+   "reign": "현종",
+   "edition": "",
+   "articles": 5699,
+   "repaired_ids": [],
+   "sha256": "017143f988c318f629e0bf9b88b225bdef0aadfd89c6d2df8ab5576147a3dbff"
+  },
+  {
+   "path": "corpus/sjw/C12.jsonl.gz",
+   "collection": "sjw",
+   "group": "C12",
+   "reign": "현종",
+   "edition": "",
+   "articles": 3221,
+   "repaired_ids": [],
+   "sha256": "df713e01f89ed98fd0e358d0cfec4c43df97c3142ca58550656a434c0e782d30"
+  },
+  {
+   "path": "corpus/sjw/C13.jsonl.gz",
+   "collection": "sjw",
+   "group": "C13",
+   "reign": "현종",
+   "edition": "",
+   "articles": 3839,
+   "repaired_ids": [],
+   "sha256": "a23866bed08f67936fb655907a58a60a8b526744aef150c49631412aea4e588b"
+  },
+  {
+   "path": "corpus/sjw/C14.jsonl.gz",
+   "collection": "sjw",
+   "group": "C14",
+   "reign": "현종",
+   "edition": "",
+   "articles": 5480,
+   "repaired_ids": [],
+   "sha256": "a113eb02d3e03b189a9feabc517be673ac51cbfa51a68efc43e4917b788cdef2"
+  },
+  {
+   "path": "corpus/sjw/C15.jsonl.gz",
+   "collection": "sjw",
+   "group": "C15",
+   "reign": "현종",
+   "edition": "",
+   "articles": 3715,
+   "repaired_ids": [],
+   "sha256": "35cd08d2629d4f62d4114b0d8bbd1424ee68e3134061cb7852772d41a0185405"
+  }
+ ],
+ "parse_failed": []
+}
