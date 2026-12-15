@@ -301,3 +301,16 @@ def test_parallel_requests_keep_keys_and_usage_separate(monkeypatch):
 
     with ThreadPoolExecutor(max_workers=2) as pool:
         assert list(pool.map(invoke, ("demo-one", "demo-two"))) == [7, 9]
+
+
+def test_native_timeout_has_its_own_code_and_is_not_retried(monkeypatch):
+    requests = []
+
+    def send(self, request, *args, **kwargs):
+        requests.append(request)
+        raise httpx.ReadTimeout("slow", request=request)
+
+    monkeypatch.setattr(httpx.Client, "send", send)
+    with pytest.raises(llm.LlmError, match="^llm_timeout$"):
+        llm.call("openai", "gpt-6-luna", "demo", "", "질문")
+    assert len(requests) == 1

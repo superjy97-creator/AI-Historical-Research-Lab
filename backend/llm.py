@@ -28,7 +28,8 @@ _AUTO_AUTH = (
     "GOOGLE_API_KEY",
     "GEMINI_API_KEY",
 )
-_TIMEOUT = 45
+# 반론·초안처럼 긴 답은 45초를 넘긴다(12/15 배포 실행에서 2차 연구 실패). 호출은 배경 작업이라 화면을 붙잡지 않는다
+_TIMEOUT = 240
 _DEFAULT_MAX_OUTPUT_TOKENS = 2000
 _OUTPUT_TOKEN_PARAMETER = {
     "anthropic": "max_tokens",
@@ -226,18 +227,32 @@ def call(
     except ImportError:
         code = "llm_unavailable"
     except Exception as error:  # noqa: BLE001 - SDK별 원문 대신 고정 오류 코드만 전달한다.
-        cause = error.__cause__ or error
-        status = getattr(cause, "status_code", getattr(cause, "code", None))
-        code = (
-            {
+        chain, pending = [], [error]  # 여러 겹으로 감싼 예외를 cause·context 양쪽으로 확인한다
+        while pending:
+            link = pending.pop(0)
+            if link is not None and all(link is not seen for seen in chain):
+                chain.append(link)
+                pending += [link.__cause__, link.__context__]
+        status = next(
+            (
+                v
+                for e in chain
+                if isinstance(v := getattr(e, "status_code", getattr(e, "code", None)), int) and 100 <= v <= 599
+            ),
+            None,
+        )
+        # 원문은 남기지 않고, 원인을 가를 수 있게 시간 초과와 상태 번호만 코드에 담는다
+        if any("timeout" in type(e).__name__.lower() for e in chain):
+            code = "llm_timeout"
+        elif isinstance(status, int):
+            code = {
                 401: "invalid_api_key",
                 403: "access_denied",
                 404: "model_unavailable",
                 429: "rate_limited",
-            }.get(status, "llm_call_failed")
-            if isinstance(status, int)
-            else "llm_call_failed"
-        )
+            }.get(status, f"provider_error_{status}")
+        else:
+            code = "llm_call_failed"
     else:
         if _finish_reason.get() in {
             "length",
