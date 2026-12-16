@@ -53,3 +53,7 @@ node_modules/
 # 공공데이터 원본 ZIP 복사본과 크기 때문에 내 PC 에만 두는 가공본(승정원일기)
 /data/raw/
 /data/local/
+
+# 수료 이전용 백업·대화 원본(공개·Obsidian 대상 아님)
+이전용_보관/
+*.sql
